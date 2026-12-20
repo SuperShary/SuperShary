@@ -43,6 +43,6 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/SuperShary/SuperShary/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-<sub>Every picture on this page is drawn by <a href="scripts">my own generator</a> and rebuilt every day from GitHub and YouTube numbers. Last run 2026-12-19.</sub>
+<sub>Every picture on this page is drawn by <a href="scripts">my own generator</a> and rebuilt every day from GitHub and YouTube numbers. Last run 2026-12-20.</sub>
 
 </div>
